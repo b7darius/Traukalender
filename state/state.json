@@ -4,7 +4,7 @@
       "Kurhaus",
       "Wiesbadener Casino-Gesellschaft"
     ],
-    "reservierbar_bis": "2028-01-01",
+    "reservierbar_bis": "2028-01-02",
     "trauorte": {
       "1187": {
         "meldet": false,
@@ -85,5 +85,5 @@
     ]
   },
   "gemeldet": {},
-  "letzte_pruefung": "2027-01-01"
+  "letzte_pruefung": "2027-01-02"
 }
